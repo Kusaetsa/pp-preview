@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta content="#ffffff" name="theme-color"/>
+<title>Главная V1</title>
+
+
+<link href="css/style.css" rel="stylesheet"/></head>
+<body>
+<header class="site-header">
+<div class="location-strip">
+  <div class="location-strip__inner">
+
+    <div aria-controls="city-dialog" aria-haspopup="dialog" id="city-trigger" class="city-select">
+      <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"></path>
+        <circle cx="12" cy="10" r="2.2"></circle>
+      </svg>
+      Ваш город: <span id="current-city">Санкт-Петербург</span>
+        <span class="rus-caption">Работаем по всей России</span>
+     </div>
+    <form class="location-strip__search" role="search">
+      <input type="search" name="q" placeholder="Поиск продукции" aria-label="Поиск продукции">
+      <button type="submit" aria-label="Найти">
+        <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <circle cx="10.8" cy="10.8" r="6.8"></circle>
+          <path d="m16 16 4.5 4.5"></path>
+        </svg>
+      </button>
+    </form>
+  </div>
+</div>
+<div class="wrap header-inner">
+<a aria-label="ПЕТРОПАК, главная" class="brand" href="#hero"><img alt="ПЕТРОПАК" height="183" src="assets/images/b4a02f9a3f04.png" width="660"/></a>
+<button aria-controls="header-nav" aria-expanded="false" class="header-menu-toggle" type="button">Меню</button>
+<nav aria-label="Основная навигация" class="site-nav" id="header-nav">
+<ul>
+<li>Решения по отраслям</li>
+<li>Возможности</li>
+<li>Кейсы</li><li>О компании</li><li>Контакты</li>
+</ul>
+</nav>
+<div class="contact">
+<a aria-label="Написать в Telegram" class="messenger-link" href="https://t.me/petropakspb_bot" title="Telegram">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M21.8 3.5 18.7 20c-.2 1-1 1.2-1.8.7l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.3L6.4 13.4l-4.9-1.5c-1-.3-1-1 .2-1.5L20.8 3c.8-.3 1.3.2 1 .5Z"></path></svg>
+</a>
+<a aria-label="Написать в MAX" class="messenger-link" href="https://max.ru/id7811623753_bot" title="MAX">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12.3 1.5c6 0 10.2 4.2 10.2 10.1 0 6-4.3 10.5-10.2 10.5-1.8 0-3.2-.3-4.6-.9l-3.9 1.2c-.8.2-1.3-.3-1.3-1.1v-9.1C2.5 5.9 6.4 1.5 12.3 1.5Zm.1 5.2c-3 0-5 2.3-5 5.5v4.4l2.1-.7c.8.7 1.8 1 2.9 1 3 0 5.1-2.2 5.1-5.2s-2.1-5-5.1-5Z" fill-rule="evenodd"></path></svg>
+</a>
+<div class="contact-details">
+<a class="contact-phone" href="tel:+78124997728">+7 (812) 499-77-28</a>
+<a class="contact-email" href="mailto:sale@petropakspb.ru">sale@petropakspb.ru</a>
+</div>
+<button aria-controls="callback-dialog" aria-haspopup="dialog" class="callback-button" type="button">Заказать звонок</button>
+</div>
+</div>
+</header>
+<main>
+<section aria-labelledby="hero-title" class="hero" id="hero">
+<div class="hero-bg-img"></div>
+<figure aria-label="Образцы упаковки ПЕТРОПАК на фоне полиграфического оборудования" class="hero-art">
+<img alt="" class="scene-photo" height="1150" src="assets/images/hero-img.webp" width="1228"/>
+</figure>
+<div class="wrap hero-inner">
+<div class="copy">
+<h1 class="headline" id="hero-title"><span>Производство</span> <span>упаковки из картона</span> <span>и микрогофрокартона</span> <span class="finish">с офсетной печатью</span></h1>
+<div class="actions">
+<button class="button button-primary" data-dialog="quote" type="button">Рассчитать упаковку 
+        <!-- svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path>
+        </svg -->
+        <span class="arrow"></span>
+</button>
+<a class="button button-secondary" href="#contacts">Обсудить проект <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.8-3.3A7.5 7.5 0 1 1 20 11.5ZM9 11.5h7"></path></svg></a>
+</div>
+<ul class="benefits">
+<li><img src="/assets/images/construction.svg" class="benefits-icon" />Конструкции под ваш продукт</li>
+<li><img src="/assets/images/quality.svg" class="benefits-icon" />Стабильное качество</li>
+<li class="gap-small"><img src="/assets/images/cicle.svg" class="benefits-icon icon-large" />Полный цикл производства</li>
+<li><img src="/assets/images/time.svg" class="benefits-icon" />Каждая партия точно в срок</li>
+</ul>
+</div>
+</div>
+<div class="slogan-band"><div class="wrap"><p class="slogan">Вы создаёте продукт.<br/><span>Мы отвечаем за его упаковку.</span></p></div></div>
+</section>
+<section aria-labelledby="industry-heading" class="industry" id="industry">
+<div class="wrap">
+<div class="industry-head">
+<h2 id="industry-heading">Решения для упаковочных задач</h2>
+</div>
+<div class="industry-grid">
+<article aria-labelledby="industry-gift-title" class="industry-card industry-card--gift">
+<div class="industry-card-copy">
+<h3 id="industry-gift-title">Подарочная упаковка</h3>
+<p>Изготовление брендированных подарочных коробок на заказ</p>
+<a aria-label="Подробнее о подарочной упаковке" class="industry-link" href="https://petropakspb.ru/katalog-produkczii/upakovka-po-naznacheniyu/podarochnaya-upakovka/">Подробнее <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+</div>
+<figure class="industry-media">
+<img alt="Новогодние подарочные коробки с ручками и упаковка куклы «Полесье»" height="941" src="assets/images/cc8248674484.jpg" width="1672"/>
+</figure>
+</article>
+<article aria-labelledby="industry-set-title" class="industry-card industry-card--set">
+<div class="industry-card-copy">
+<h3 id="industry-set-title">Упаковка для наборов</h3>
+<p>Коробки для наборов товаров по индивидуальным размерам</p>
+<a aria-label="Подробнее об упаковке для наборов" class="industry-link" href="https://petropakspb.ru/katalog-produkczii/upakovka-po-tipu-konstrukczii/kryishka-dno">Подробнее <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+</div>
+<figure class="industry-media">
+<img alt="Упаковка наборов «Нева Металл Посуда», BoShe и Del Skabaro рядом с продукцией" height="941" src="assets/images/1fddf28cba53.jpg" width="1672"/>
+</figure>
+</article>
+<article aria-labelledby="industry-promo-title" class="industry-card industry-card--promo">
+<div class="industry-card-copy">
+<h3 id="industry-promo-title">Промоупаковка</h3>
+<p>Упаковка для рекламных акций и промокоробки для брендов</p>
+<a aria-label="Подробнее о промоупаковке" class="industry-link" href="https://petropakspb.ru/katalog-produkczii/pos-materialy/promo-upakovka">Подробнее <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+</div>
+<figure class="industry-media">
+<img alt="Промоупаковка с окнами для подарочного набора и канистры моторного масла" height="941" src="assets/images/59d797e67cfa.jpg" width="1671"/>
+</figure>
+</article>
+<article aria-labelledby="industry-display-title" class="industry-card industry-card--display">
+<div class="industry-card-copy">
+<h3 id="industry-display-title">Шоубоксы</h3>
+<p>Шоу-боксы и демонстрационная упаковка для продукции</p>
+<a aria-label="Подробнее о шоубоксах" class="industry-link" href="https://petropakspb.ru/katalog-produkczii/pos-materialy/show-boksy">Подробнее <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+</div>
+<figure class="industry-media">
+<img alt="Открытый шоубокс Bionova SHINY с батончиками и коробки THE ZERNO и «Ол Лайт»" height="941" src="assets/images/7443a95940c3.jpg" width="1672"/>
+</figure>
+</article>
+</div>
+<div class="industry-actions"><a class="industry-link" href="https://petropakspb.ru/katalog-produkczii/">Смотреть все решения 
+<!--svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg-->
+<span class="arrow"></span>
+</a></div>
+</div>
+</section>
+<section aria-labelledby="capabilities-title" class="capabilities" id="capabilities">
+<div class="wrap">
+<div class="cap-layout">
+<header class="cap-head">
+<h2 id="capabilities-title">Возможности<br/>для вашей упаковки</h2>
+<p>Помогаем подобрать конструкцию, материал, печать и отделку именно под ваши задачи.</p>
+</header>
+<ul aria-label="Технологии ПЕТРОПАК" class="cap-grid">
+<li class="cap-item cap-item--design">
+<!-- Исходник: разработка конструкции.jpg. -->
+<figure class="cap-photo cap-photo--design cap-photo-1">
+<img src="assets/images/possibility-1.webp" width="237" height="274" alt="разработка конструкции упаковки ПЕТРОПАК" />
+</figure>
+<div class="cap-copy">
+<h3>Разработка<br/>конструкции</h3>
+<p>Разрабатываем конструкцию упаковки с учётом особенностей вашего продукта, сборки, хранения и транспортировки.</p>
+</div>
+</li>
+<li class="cap-item cap-item--offset">
+<!-- V2, «Офсетная печать». -->
+<figure class="cap-photo cap-photo--design cap-photo-2">
+<img alt="Печатник проверяет полноцветные печатные листы" height="237" src="/assets/images/possibility-2.webp" width="274"/>
+</figure>
+<div class="cap-copy">
+<h3>Офсетная<br/>печать</h3>
+<p>Воплощаем ваши идеи на картоне, обеспечивая высокое качество печати, стабильность цвета и повторяемость тиражей.</p>
+</div>
+</li>
+<li class="cap-item cap-item--board">
+<!-- Исходник: каширование.jpg. -->
+<figure class="cap-photo cap-photo--design cap-photo-3">
+<img src="assets/images/possibility-3.webp" width="237" height="274" alt="разработка конструкции упаковки ПЕТРОПАК" />
+</figure>
+<div class="cap-copy">
+<h3>Кашированный<br/><span>микрогофрокартон</span></h3>
+<p>Объединяем прочность и жёсткость гофрокартона с гладкой поверхностью для яркой, детализированной печати.</p>
+</div>
+</li>
+<li class="cap-item cap-item--drip">
+<!-- Исходник: дрип2.jpg. -->
+<figure class="cap-photo cap-photo--drip cap-photo--round">
+<svg aria-label="Фактура шагрени и гладкие глянцевые участки лакового покрытия Drip-off" class="cap-drip-detail" role="img" viewbox="580 120 650 650"><image height="932" href="assets/images/d382ede3097b.jpg" width="1308"/></svg>
+</figure>
+<div class="cap-copy">
+<h3>Drip-off<br/>лакирование</h3>
+<p>Помогаем придать упаковке премиальный внешний вид благодаря сочетанию фактурных и глянцевых эффектов.</p>
+</div>
+</li>
+<li class="cap-item cap-item--twin">
+<!-- Исходник: Твин.jpg. -->
+<figure class="cap-photo cap-photo--twin cap-photo--round">
+<img alt="Глянцевый орнамент Twin-лакирования на матовой чёрной поверхности" height="1097" src="assets/images/3d55b31f1433.jpg" width="1434"/>
+</figure>
+<div class="cap-copy">
+<h3>Twin - лакирование</h3>
+<p>Помогаем выделить главную идею дизайна за счёт контраста матовых и глянцевых поверхностей.</p>
+</div>
+</li>
+<li class="cap-item cap-item--kraft">
+<!-- Исходник: имитация крафта.jpg. -->
+<figure class="cap-photo cap-photo--kraft cap-photo--round">
+<img alt="Печатная имитация крафта с белым рисунком картриджа" height="1280" src="assets/images/possibility-6.webp" width="960"/>
+</figure>
+<div class="cap-copy">
+<h3>ЭКО упаковка</h3>
+<p>Помогаем подчеркнуть натуральность вашего продукта через материалы и визуальные решения упаковки.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<!--div class="cap-footer">
+<div class="wrap">
+<a href="https://petropakspb.ru/texnologii/">
+          Узнать о всех возможностях
+          <svg aria-hidden="true" fill="none" viewbox="0 0 32 32">
+<path d="M4 16h22m-8-8 8 8-8 8" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</a>
+</div>
+</div-->
+</section>
+<div class="cap-footer">
+<a href="https://petropakspb.ru/texnologii/">Узнать о всех возможностях
+<div class="arrow"></div>
+</a>
+</div>
+<section aria-labelledby="home-cases-title" class="home-cases" id="cases">
+<div class="wrap">
+<header class="home-cases__head">
+<h2 id="home-cases-title">Практические кейсы по упаковке</h2>
+</header>
+<div class="home-cases__grid">
+<article aria-labelledby="home-case-assembly-title" class="home-case home-case--assembly">
+<div class="home-case__media">
+<img alt="Коробка для моторного масла и крупный план укладки канистр" src="assets/images/case-1.webp" />
+</div>
+<div class="home-case__copy">
+<div class="home-case__meta">
+<p class="home-case__category">Сборка и защита</p>
+</div>
+<h3 id="home-case-assembly-title">
+<button aria-haspopup="dialog" class="home-case__open" data-home-case="home-case-assembly-dialog" type="button">
+<span>Ускорили сборку коробки<br/><strong class="home-case__result">в 3,5 раза</strong></span>
+<svg aria-hidden="true" fill="none" viewbox="0 0 32 24"><path d="M3 12h24m-8-8 8 8-8 8" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path></svg>
+</button>
+</h3>
+<p class="home-case__summary">Чтобы упростить ручную сборку, заменили «ласточкин хвост» на автодно. Теперь сборка занимает 2 секунды вместо 7.</p>
+</div>
+</article>
+<article aria-labelledby="home-case-cookware-title" class="home-case home-case--cookware">
+<div class="home-case__media">
+<img alt="Упаковка набора посуды и жаровни ORION от НЕВА Металл Посуда" height="1086" src="assets/images/case-2.webp" width="1448"/>
+</div>
+<div class="home-case__copy">
+<div class="home-case__meta">
+<p class="home-case__category">Разработка проекта упаковки</p>
+</div>
+<h3 id="home-case-cookware-title">
+<button aria-haspopup="dialog" class="home-case__open" data-home-case="home-case-cookware-dialog" type="button">
+<span>Помогли разработать премиальную линейку упаковки для НЕВА Металл Посуда</span>
+<svg aria-hidden="true" fill="none" viewbox="0 0 32 24"><path d="M3 12h24m-8-8 8 8-8 8" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path></svg>
+</button>
+</h3>
+<p class="home-case__summary">Для премиальной серии посуды проработали конструкцию, материал и отделку. Получилась единая линейка упаковки.</p>
+</div>
+</article>
+<article aria-labelledby="home-case-line-title" class="home-case home-case--line">
+<div class="home-case__media">
+<img alt="Коробка «Изолят» UNATUNA и фасовочное оборудование" height="941" src="assets/images/case-3.webp" width="1671"/>
+</div>
+<div class="home-case__copy">
+<div class="home-case__meta">
+<p class="home-case__category">Автоматическая фасовка</p>
+</div>
+<h3 id="home-case-line-title">
+<button aria-haspopup="dialog" class="home-case__open" data-home-case="home-case-line-dialog" type="button">
+<span>Адаптировали упаковку под автоматическую фасовку</span>
+<svg aria-hidden="true" fill="none" viewbox="0 0 32 24"><path d="M3 12h24m-8-8 8 8-8 8" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path></svg>
+</button>
+</h3>
+<p class="home-case__summary">Доработали конструкцию и проверили её на линии заказчика. Упаковка подходит для автоматической фасовки.</p>
+</div>
+</article>
+</div>
+<div class="home-cases__end">
+<a class="home-cases__all" href="https://petropakspb.ru/portfolio/">
+Смотреть все кейсы <span class="home-cases__all-icon">
+<!--svg aria-hidden="true" fill="none" viewbox="0 0 32 24"><path d="M3 12h24m-8-8 8 8-8 8" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path></svg-->
+<span class="arrow"></span>
+</span>
+</a>
+</div>
+</div>
+<dialog aria-labelledby="home-case-assembly-dialog-title" class="home-cases__dialog" id="home-case-assembly-dialog">
+<p class="home-cases__preview-note">Временный предпросмотр кейса</p>
+<h2 id="home-case-assembly-dialog-title">Ускорили сборку коробки в 3,5 раза</h2>
+<p><strong>Задача.</strong> Упростить ручную сборку коробки и сократить время на этой операции.</p>
+<p><strong>Решение.</strong> Заменили дно «ласточкин хвост» на автодно и учли нагрузку от канистры.</p>
+<p><strong>Результат.</strong> Сборка одной коробки занимает 2 секунды вместо 7. Новая конструкция удерживает канистру массой 4,8 кг.</p>
+<form method="dialog"><button autofocus="" type="submit">Закрыть</button></form>
+</dialog>
+<dialog aria-labelledby="home-case-cookware-dialog-title" class="home-cases__dialog" id="home-case-cookware-dialog">
+<p class="home-cases__preview-note">Временный предпросмотр кейса</p>
+<h2 id="home-case-cookware-dialog-title">Помогли разработать премиальную линейку упаковки для НЕВА Металл Посуда</h2>
+<p><strong>Задача.</strong> Разработать упаковку, которая соответствует позиционированию премиальной линейки посуды.</p>
+<p><strong>Решение.</strong> Проработали конструкцию, материал и декоративное лакирование с учётом особенностей посуды и требований заказчика.</p>
+<p><strong>Результат.</strong> Получилась линейка упаковки, соответствующая премиальному позиционированию продукции.</p>
+<form method="dialog"><button autofocus="" type="submit">Закрыть</button></form>
+</dialog>
+<dialog aria-labelledby="home-case-line-dialog-title" class="home-cases__dialog" id="home-case-line-dialog">
+<p class="home-cases__preview-note">Временный предпросмотр кейса</p>
+<h2 id="home-case-line-dialog-title">Адаптировали упаковку под автоматическую фасовку</h2>
+<p><strong>Задача.</strong> Обеспечить совместимость коробки «Изолят» с автоматической фасовочной линией.</p>
+<p><strong>Решение.</strong> Адаптировали конструкцию под требования оборудования заказчика и проверили её на линии.</p>
+<p><strong>Результат.</strong> Упаковка адаптирована для автоматической фасовки.</p>
+<p>Кадр «Изолят» иллюстрирует процесс фасовки. Связь кадра с описанным проектом требует подтверждения.</p>
+<form method="dialog"><button autofocus="" type="submit">Закрыть</button></form>
+</dialog>
+</section>
+<!-- V3.14: original six-package artwork, split HTML heading and original V3.11 testimonials. -->
+<section aria-labelledby="trust-heading" class="trust-section" id="trust"><svg aria-hidden="true" class="trust-tone-filter" focusable="false" height="0" width="0" xmlns="http://www.w3.org/2000/svg"><defs><filter color-interpolation-filters="sRGB" id="trust-blue-tone"><fecolormatrix type="saturate" values="0"></fecolormatrix><fecomponenttransfer><fefuncr amplitude="1" exponent="1.6" offset="0" type="gamma"></fefuncr><fefuncg amplitude="1" exponent="1.6" offset="0" type="gamma"></fefuncg><fefuncb amplitude="1" exponent="1.6" offset="0" type="gamma"></fefuncb></fecomponenttransfer><fecolormatrix type="matrix" values=".1717 .5777 .0584 0 .1922 .1409 .4740 .0478 0 .3373 .1017 .3421 .0346 0 .5216 0 0 0 1 0"></fecolormatrix></filter></defs></svg><div class="wrap"><div class="trust-head"><h2 id="trust-heading">Нам доверяют</h2></div><div aria-label="Клиенты ПЕТРОПАК" class="trust-logos">
+<div aria-label="Аквафор" class="trust-logo trust-logo--wide" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="39" viewbox="0 0 200 39" width="200"><defs><image height="39" href="assets/images/4cbc13154f38.png" id="petropak-trust-art-1" width="200"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-1"></use><use class="trust-art__color" href="#petropak-trust-art-1"></use></svg></div>
+<div aria-label="ОСЗ (Luminarc)" class="trust-logo trust-logo--wide" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="38" viewbox="0 0 200 38" width="200"><defs><image height="38" href="assets/images/02e935740125.png" id="petropak-trust-art-2" width="200"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-2"></use><use class="trust-art__color" href="#petropak-trust-art-2"></use></svg></div>
+<div aria-label="НЕВА Металл Посуда" class="trust-logo trust-logo--wide" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="30" viewbox="0 0 150 30" width="150"><defs><image height="30" href="assets/images/748da76d2299.png" id="petropak-trust-art-3" width="150"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-3"></use><use class="trust-art__color" href="#petropak-trust-art-3"></use></svg></div>
+<div aria-label="Философия сна" class="trust-logo trust-logo--compact" data-brand="sleep" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="795" viewbox="0 0 691 795" width="691"><defs><image height="795" href="assets/images/a9000ff79a0b.svg" id="petropak-trust-art-4" width="691"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-4"></use><use class="trust-art__color" href="#petropak-trust-art-4"></use></svg></div>
+<div aria-label="Каскад (Navigator)" class="trust-logo trust-logo--wide" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="67" viewbox="0 0 200 67" width="200"><defs><image height="67" href="assets/images/cedcb6385998.png" id="petropak-trust-art-5" width="200"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-5"></use><use class="trust-art__color" href="#petropak-trust-art-5"></use></svg></div>
+<div aria-label="Полесье" class="trust-logo trust-logo--wide" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="69" viewbox="0 0 250 69" width="250"><defs><image height="69" href="assets/images/b41a1b55830a.png" id="petropak-trust-art-6" width="250"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-6"></use><use class="trust-art__color" href="#petropak-trust-art-6"></use></svg></div>
+<div aria-label="Эссен Продакшн" class="trust-logo trust-logo--wide" data-brand="essen" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="53" viewbox="0 0 220 53" width="220"><defs><image height="53" href="assets/images/1a4f4e0e1af6.svg" id="petropak-trust-art-7" width="220"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-7"></use><use class="trust-art__color" href="#petropak-trust-art-7"></use></svg></div>
+<div aria-label="БАРЬЕР" class="trust-logo trust-logo--wide" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="39" viewbox="0 0 200 39" width="200"><defs><image height="39" href="assets/images/06e7ee9de2cb.png" id="petropak-trust-art-8" width="200"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-8"></use><use class="trust-art__color" href="#petropak-trust-art-8"></use></svg></div>
+<div aria-label="Рокси Кидс" class="trust-logo trust-logo--wide" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="424" viewbox="0 0 963 424" width="963"><defs><image height="424" href="assets/images/3dccbcbac767.svg" id="petropak-trust-art-9" width="963"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-9"></use><use class="trust-art__color" href="#petropak-trust-art-9"></use></svg></div>
+<div aria-label="Север-Метрополь" class="trust-logo trust-logo--standard" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art trust-art--sever" focusable="false" height="384" viewbox="0 0 382 384" width="382"><defs><image height="384" href="assets/images/3a95feb06c3a.webp" id="petropak-trust-art-10" width="382"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-10"></use><use class="trust-art__color" href="#petropak-trust-art-10"></use></svg></div>
+<div aria-label="Фабрика счастья" class="trust-logo trust-logo--compact" data-brand="fabrika" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="305" viewbox="0 0 294 305" width="294"><defs><image height="305" href="assets/images/078fc95c2705.png" id="petropak-trust-art-11" width="294"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-11"></use><use class="trust-art__color" href="#petropak-trust-art-11"></use></svg></div>
+<div aria-label="Молвест" class="trust-logo trust-logo--standard" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="170.1" viewbox="0 0 287.2 170.1" width="287.2"><defs><image height="170.1" href="assets/images/47dc50a1edac.svg" id="petropak-trust-art-12" width="287.2"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-12"></use><use class="trust-art__color" href="#petropak-trust-art-12"></use></svg></div>
+<div aria-label="SmartBar" class="trust-logo trust-logo--wide" data-brand="smartbar" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="78" viewbox="40 115 232 78" width="232"><defs><image height="320" href="assets/images/1db370fc0c69.jpg" id="petropak-trust-art-13" width="320"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-13"></use><use class="trust-art__color" href="#petropak-trust-art-13"></use></svg></div>
+<div aria-label="Гейзер" class="trust-logo trust-logo--wide" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="60" viewbox="0 0 200 60" width="200"><defs><image height="60" href="assets/images/effcc811db4c.png" id="petropak-trust-art-14" width="200"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-14"></use><use class="trust-art__color" href="#petropak-trust-art-14"></use></svg></div>
+<div aria-label="Ландскрона (Vari)" class="trust-logo trust-logo--wide" role="img" tabindex="0"><svg aria-hidden="true" class="trust-art" focusable="false" height="46" viewbox="0 0 171 46" width="171"><defs><image height="46" href="assets/images/2c348b6d6ec9.png" id="petropak-trust-art-15" width="171"/></defs><use class="trust-art__blue" filter="url(#trust-blue-tone)" href="#petropak-trust-art-15"></use><use class="trust-art__color" href="#petropak-trust-art-15"></use></svg></div>
+</div></div></section>
+<section aria-labelledby="reviews-heading" class="pp-reviews" id="reviews">
+<div class="wrap">
+<div class="pp-reviews__stage">
+<h2 class="pp-reviews__heading" id="reviews-heading"><span class="pp-reviews__title-left">За что <strong>НАС</strong></span> <span class="pp-reviews__title-right"><strong>ЦЕНЯТ</strong><span>КЛИЕНТЫ</span></span></h2>
+<figure class="pp-reviews__art"><img alt="Упаковка ПЕТРОПАК: БАРЬЕР, Luminarc, Банда умников, PURRY, Navigator и Онлайт" height="887" loading="eager" src="assets/images/reviews-img.webp" width="1774"/></figure>
+</div>
+<div aria-label="Отзывы клиентов" aria-roledescription="карусель" class="pp-reviews__carousel" role="region">
+<button aria-controls="review-track" aria-label="Предыдущие отзывы" class="pp-reviews__arrow pp-reviews__arrow--prev" id="review-prev" type="button"><svg aria-hidden="true" fill="none" viewbox="0 0 32 24"><path d="M4 12h23m-8-8 8 8-8 8" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button>
+<div class="pp-reviews__viewport"><div class="pp-reviews__track" id="review-track">
+<article class="pp-review" data-company="Аквафор">
+<a aria-label="Читать отзыв: Аквафор, Регина Миронова" class="pp-review__link" href="https://petropakspb.ru/otzyivyi-o-nas#:~:text=%D0%A0%D0%B5%D0%B3%D0%B8%D0%BD%D0%B0%20%D0%9C%D0%B8%D1%80%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0" rel="noopener noreferrer" target="_blank">
+<blockquote class="pp-review__quote"><p>Компания «Аквафор» сотрудничает с типографией «ПЕТРОПАК» уже более 8 лет. За время сотрудничества много воды утекло, многое мы преодолели вместе. Наш менеджер всегда очень внимательна к любым нашим пожеланиям.</p></blockquote>
+<footer class="pp-review__credit"><span class="pp-review__brand"><img alt="Аквафор" height="60" src="assets/images/68878ad7bf25.png" width="140"/></span><div class="pp-review__identity"><h3>Регина Миронова</h3><p>Директор по закупкам</p></div><span class="pp-review__open"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></span></footer>
+</a>
+</article>
+<article class="pp-review" data-company="ГК Navigator">
+<a aria-label="Читать отзыв: ГК Navigator, Виктор Колесник" class="pp-review__link" href="https://petropakspb.ru/otzyivyi-o-nas#:~:text=%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80" rel="noopener noreferrer" target="_blank">
+<blockquote class="pp-review__quote"><p>Группа компаний «Навигатор» сотрудничает с компанией «ПЕТРОПАК» уже более 5 лет. Оперативность выполнения заказов предоставляет нам большие возможности для маневров.</p></blockquote>
+<footer class="pp-review__credit"><span class="pp-review__brand"><img alt="ГК Navigator" height="60" src="assets/images/6c70807023c5.png" width="140"/></span><div class="pp-review__identity"><h3>Виктор Колесник</h3><p>Начальник отдела планирования производства</p></div><span class="pp-review__open"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></span></footer>
+</a>
+</article>
+<article class="pp-review" data-company="ООО «ЦЕНТЭКО»">
+<a aria-label="Читать отзыв: ООО «ЦЕНТЭКО», Мария Белова" class="pp-review__link" href="https://petropakspb.ru/otzyivyi-o-nas#:~:text=%D0%91%D0%B5%D0%BB%D0%BE%D0%B2%D0%B0%20%D0%9C%D0%B0%D1%80%D0%B8%D1%8F" rel="noopener noreferrer" target="_blank">
+<blockquote class="pp-review__quote"><p>ООО «ПЕТРОПАК» зарекомендовали себя как ответственный партнер, применяющий индивидуальный подход к клиенту и соблюдающий принятые на себя обязательства.</p></blockquote>
+<footer class="pp-review__credit"><span class="pp-review__brand"><img alt="ООО «ЦЕНТЭКО»" height="60" src="assets/images/196259c8b81a.png" width="140"/></span><div class="pp-review__identity"><h3>Мария Белова</h3><p>Коммерческий директор</p></div><span class="pp-review__open"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></span></footer>
+</a>
+</article>
+<article class="pp-review" data-company="БАРЬЕР">
+<a aria-label="Читать отзыв: БАРЬЕР, Ирина Акимова" class="pp-review__link" href="https://petropakspb.ru/otzyivyi-o-nas#:~:text=%D0%90%D0%BA%D0%B8%D0%BC%D0%BE%D0%B2%D0%B0%20%D0%98%D1%80%D0%B8%D0%BD%D0%B0" rel="noopener noreferrer" target="_blank">
+<blockquote class="pp-review__quote"><p>Работаем с этой компанией не первый год. Все четко, слаженно и вовремя. Быстро реагируют на любой как стандартный, так и нестандартный запрос. При этом исполнение не подводит.</p></blockquote>
+<footer class="pp-review__credit"><span class="pp-review__brand"><img alt="БАРЬЕР" height="60" src="assets/images/65c7020e75c2.png" width="140"/></span><div class="pp-review__identity"><h3>Ирина Акимова</h3><p>Старший менеджер по закупкам</p></div><span class="pp-review__open"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></span></footer>
+</a>
+</article>
+<article class="pp-review" data-company="Банда умников">
+<a aria-label="Читать отзыв: Банда умников, Ирина Захарчук" class="pp-review__link" href="https://petropakspb.ru/otzyivyi-o-nas#:~:text=%D0%97%D0%B0%D1%85%D0%B0%D1%80%D1%87%D1%83%D0%BA%20%D0%98%D1%80%D0%B8%D0%BD%D0%B0" rel="noopener noreferrer" target="_blank">
+<blockquote class="pp-review__quote"><p>Работаем с компанией уже несколько лет! Все запросы по изготовлению коробок — только к ним. Всё чётко и быстро: реализуют любую идею, сделают прототип и доставят в офис для согласования.</p></blockquote>
+<footer class="pp-review__credit"><span class="pp-review__brand pp-review__brand--banda"><img alt="Банда умников" height="60" src="assets/images/a8e6ab73b914.jpg" width="140"/></span><div class="pp-review__identity"><h3>Ирина Захарчук</h3><p>Project-менеджер</p></div><span class="pp-review__open"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></span></footer>
+</a>
+</article>
+<article class="pp-review" data-company="ООО «ПромСиз»">
+<a aria-label="Читать отзыв: ООО «ПромСиз», Татьяна Ермолаева" class="pp-review__link" href="https://petropakspb.ru/otzyivyi-o-nas" rel="noopener noreferrer" target="_blank">
+<blockquote class="pp-review__quote"><p>Работаем с компанией «ПЕТРОПАК» много лет. Коробка всегда выполнена качественно и доставлена в срок. Расскажут и подскажут очень подробно о деталях, в которых можно не разбираться.</p></blockquote>
+<footer class="pp-review__credit"><span class="pp-review__brand pp-review__brand--promsiz"><img alt="ООО «ПромСиз»" height="337" src="assets/images/de69f046d71c.png" width="644"/></span><div class="pp-review__identity"><h3>Татьяна Ермолаева</h3><p>Менеджер по снабжению</p></div><span class="pp-review__open"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></span></footer>
+</a>
+</article>
+</div></div>
+<button aria-controls="review-track" aria-label="Следующие отзывы" class="pp-reviews__arrow pp-reviews__arrow--next" id="review-next" type="button"><svg aria-hidden="true" fill="none" viewbox="0 0 32 24"><path d="M4 12h23m-8-8 8 8-8 8" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button>
+</div>
+<p aria-atomic="true" aria-live="polite" class="pp-reviews__status" role="status"></p>
+</div>
+</section>
+<section aria-labelledby="work-heading" class="work-process" id="work"><div class="wrap"><div class="work-process__head"><h2 id="work-heading">Как мы работаем</h2></div><ol class="work-process__steps">
+<li class="work-step"><div class="work-step__visual"><span aria-hidden="true" class="work-step__number">01</span>
+<img src="/assets/images/conversation.svg" class="work-step-image" />
+</div>
+<span aria-hidden="true" class="work-step__connector"><svg fill="none" preserveaspectratio="none" viewbox="0 0 100 14"><path d="M0 7h97m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.3" vector-effect="non-scaling-stroke"></path></svg></span><h3>Подберём решение</h3><p>Изучим вашу задачу, особенности продукта и требования к упаковке.</p></li>
+<li class="work-step"><div class="work-step__visual"><span aria-hidden="true" class="work-step__number">02</span>
+<img src="/assets/images/dev.svg" class="work-step-image image-transform" /></div><span aria-hidden="true" class="work-step__connector"><svg fill="none" preserveaspectratio="none" viewbox="0 0 100 14"><path d="M0 7h97m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.3" vector-effect="non-scaling-stroke"></path></svg></span><h3>Разработаем конструкцию</h3><p>Разработаем конструкцию и изготовим образец для согласования.</p></li>
+<li class="work-step"><div class="work-step__visual"><span aria-hidden="true" class="work-step__number">03</span>
+        <img src="/assets/images/color.svg" class="work-step-image" />
+</div><span aria-hidden="true" class="work-step__connector"><svg fill="none" preserveaspectratio="none" viewbox="0 0 100 14"><path d="M0 7h97m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.3" vector-effect="non-scaling-stroke"></path></svg></span><h3>Согласуем макет и цвет</h3><p>Согласуем оригинал-макет и требования к цветопередаче.</p></li>
+<li class="work-step"><div class="work-step__visual"><span aria-hidden="true" class="work-step__number">04</span>
+        <img src="/assets/images/manufacturing.svg" class="work-step-image" /> 
+</div><span aria-hidden="true" class="work-step__connector"><svg fill="none" preserveaspectratio="none" viewbox="0 0 100 14"><path d="M0 7h97m-6-5 6 5-6 5" stroke="currentColor" stroke-width="1.3" vector-effect="non-scaling-stroke"></path></svg></span><h3>Произведём тираж</h3><p>Изготовим упаковку с контролем качества на всех этапах производства.</p></li>
+<li class="work-step"><div class="work-step__visual"><span aria-hidden="true" class="work-step__number">05</span>
+<img src="/assets/images/delivery.svg" class="work-step-image" /> </div><h3>Отгрузим заказ</h3><p>Подготовим и отгрузим тираж в согласованные сроки.</p></li>
+</ol></div></section>
+<section aria-labelledby="faq-heading" class="order-faq" id="faq"><div class="wrap"><div class="faq-layout"><aside class="faq-art">
+<h2 id="faq-heading">Всё, что нужно знать<br/>перед заказом</h2>
+<img alt="Упаковка Глимфамин, Аквафор, UNATUNA, Nanosmoke и Luminarc на подиумах" height="1674" src="assets/images/cfa7c9ef8935.webp" width="1024"/>
+</aside><div class="faq-list"><article class="faq-item is-open" data-answer-available="true"><h3><button aria-controls="faq-answer-0" aria-expanded="true" class="faq-toggle" id="faq-question-0" type="button"><span>Какие тиражи упаковки принимаются в работу?</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button></h3><div aria-hidden="false" aria-labelledby="faq-question-0" class="faq-answer" id="faq-answer-0" role="region"><div class="faq-answer__inner"><div class="faq-answer__copy"><p>Мы изготавливаем картонную упаковку с печатью для компаний, которым необходимы регулярные поставки или крупные тиражи. Организуем серийное производство коробок на заказ с отгрузкой готовой упаковки по согласованному графику. Объём тиража определяем с учётом потребностей заказчика, конструкции и особенностей производства.</p></div></div></div></article><article class="faq-item" data-answer-available="true"><h3><button aria-controls="faq-answer-1" aria-expanded="false" class="faq-toggle" id="faq-question-1" type="button"><span>Можно ли заказать упаковку по индивидуальным размерам для моего товара?</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button></h3><div aria-hidden="true" aria-labelledby="faq-question-1" class="faq-answer" id="faq-answer-1" inert="" role="region"><div class="faq-answer__inner"><div class="faq-answer__copy"><p>Да, производство упаковки осуществляется по индивидуальному заказу. Мы изготавливаем коробки по размерам для вашей конкретной продукции или набора товаров, возможно изготовление коробок нестандартных размеров или формата. Разработку конструкции упаковки по ТЗ выполняем бесплатно, учитывая вес, габариты и особенности продукта. Также предлагаем оптимизацию уже существующей конструкции коробки для снижения расхода материала, а соответственно, и итоговой стоимости изготовления упаковки.</p></div></div></div></article><article class="faq-item" data-answer-available="true"><h3><button aria-controls="faq-answer-2" aria-expanded="false" class="faq-toggle" id="faq-question-2" type="button"><span>Из какого картона производится упаковка — обычного, гофрокартона или микрогофрокартона?</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button></h3><div aria-hidden="true" aria-labelledby="faq-question-2" class="faq-answer" id="faq-answer-2" inert="" role="region"><div class="faq-answer__inner"><div class="faq-answer__copy"><p>Основной материал, который мы используем на производстве, — микрогофрокартон (МГК). Коробки из него обладают достаточной прочностью и жёсткостью. Материал подбираем под конкретную задачу заказчика, учитывая особенности продукции и требования к упаковке. Используем картон, соответствующий современным стандартам качества и экологичности, подходящий для упаковки пищевых продуктов, косметики и бытовой химии.</p></div></div></div></article><article class="faq-item" data-answer-available="true"><h3><button aria-controls="faq-answer-3" aria-expanded="false" class="faq-toggle" id="faq-question-3" type="button"><span>Можно ли заказать брендированную упаковку с логотипом, тиснением и другими видами отделки?</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button></h3><div aria-hidden="true" aria-labelledby="faq-question-3" class="faq-answer" id="faq-answer-3" inert="" role="region"><div class="faq-answer__inner"><div class="faq-answer__copy"><p>Да, мы в ПЕТРОПАК изготавливаем коробки с логотипом, используем офсетную печать, металлизацию, тиснение фольгой и лакирование, в том числе технологию drip-off. Наше оборудование позволяет применять современные технологии нанесения как для экономичной упаковки, так и для решений премиум-сегмента.</p><p>Конструкцию упаковки разрабатываем по техническому заданию, учитывая размеры, вес и особенности продукции. Печать и постпечатную обработку выполняем в соответствии с требованиями к оформлению и фирменным стилем заказчика.</p></div></div></div></article><article class="faq-item" data-answer-available="true"><h3><button aria-controls="faq-answer-4" aria-expanded="false" class="faq-toggle" id="faq-question-4" type="button"><span>Можно ли согласовать образец и цветопробу перед изготовлением тиража коробок?</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button></h3><div aria-hidden="true" aria-labelledby="faq-question-4" class="faq-answer" id="faq-answer-4" inert="" role="region"><div class="faq-answer__inner"><div class="faq-answer__copy"><p>Да, перед запуском тиража обязательно согласовываются цветопроба и физический образец коробки из того же картона, который пойдёт в производство. Вы утверждаете макет и цветопробу, и только после этого запускается изготовление вашего заказа.</p><p>Для контроля цвета на производстве используется система KBA DensiTronic Professional, которая сравнивает результат печати с эталоном и при необходимости корректирует печатную машину, что позволяет контролировать соответствие цвета при изготовлении серийного тиража брендированных коробок.</p></div></div></div></article><article class="faq-item" data-answer-available="true"><h3><button aria-controls="faq-answer-5" aria-expanded="false" class="faq-toggle" id="faq-question-5" type="button"><span>Какова цена картонной упаковки, от чего зависит стоимость изготовления?</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button></h3><div aria-hidden="true" aria-labelledby="faq-question-5" class="faq-answer" id="faq-answer-5" inert="" role="region"><div class="faq-answer__inner"><div class="faq-answer__copy"><p>Стоимость упаковки рассчитывается индивидуально для каждого заказа и зависит от тиража (чем он больше, тем ниже цена единицы), конструкции, типа картона, размеров, вида печати и постпечатной обработки. Разработка конструкции фирменной упаковки выполняется бесплатно.</p><p>Чтобы рассчитать стоимость изготовления упаковки, обратитесь к менеджеру. Укажите необходимый тираж, размеры коробки и пожелания к оформлению — эти данные помогут подготовить расчёт под вашу задачу.</p></div></div></div></article><article class="faq-item" data-answer-available="true"><h3><button aria-controls="faq-answer-6" aria-expanded="false" class="faq-toggle" id="faq-question-6" type="button"><span>Какие сроки изготовления упаковки, что если заказ нужен срочно?</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button></h3><div aria-hidden="true" aria-labelledby="faq-question-6" class="faq-answer" id="faq-answer-6" inert="" role="region"><div class="faq-answer__inner"><div class="faq-answer__copy"><p>Средний срок изготовления картонной упаковки — от 10 до 21 дня, точное время производства зависит от сложности конструкции, тиража и вида обработки. Дата готовности фиксируется индивидуально после согласования макета и утверждения цветопробы.</p><p>Если вам нужно срочное изготовление коробок на заказ к определённой дате, сообщите об этом менеджеру на этапе расчёта. При наличии возможности мы подстроим график производства под ваш дедлайн.</p></div></div></div></article><article class="faq-item" data-answer-available="true"><h3><button aria-controls="faq-answer-7" aria-expanded="false" class="faq-toggle" id="faq-question-7" type="button"><span>Есть ли доставка по России и на каких условиях?</span><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></button></h3><div aria-hidden="true" aria-labelledby="faq-question-7" class="faq-answer" id="faq-answer-7" inert="" role="region"><div class="faq-answer__inner"><div class="faq-answer__copy"><p>Доставка готовых картонных коробок осуществляется по всей России. По Санкт-Петербургу возможна доставка собственным транспортом — возможность, стоимость и сроки такой доставки согласовываем при оформлении заказа. В Москву и другие регионы России доставляем картонную упаковку транспортными компаниями.</p><p>При больших объёмах возможно хранение готовой упаковки на нашем складе с отгрузкой партиями по согласованному графику.</p></div></div></div></article></div></div></div></section>
+<section aria-labelledby="project-contact-heading" class="project-contact" id="contacts">
+<div class="project-contact__surface">
+<div class="wrap">
+<div class="project-contact__main">
+<div class="project-contact__intro">
+<h2 id="project-contact-heading">Обсудим ваш <span>проект</span></h2>
+<p class="project-contact__lead">Пришлите нам готовое ТЗ или расскажите о продукте. Поможем определить конструкцию, материал, печать и отделку.</p>
+<div class="project-contact__direct">
+<div class="project-contact__method"><span>По телефону</span><a class="project-contact__link" href="tel:+78124997728">+7 (812) 499-77-28</a></div>
+<div class="project-contact__method"><span>По почте</span><a class="project-contact__link" href="mailto:sale@petropakspb.ru">sale@petropakspb.ru</a></div>
+<div class="project-contact__messengers"><a href="https://t.me/petropakspb_bot" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M21.8 3.5 18.7 20c-.2 1-1 1.2-1.8.7l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.3L6.4 13.4l-4.9-1.5c-1-.3-1-1 .2-1.5L20.8 3c.8-.3 1.3.2 1 .5Z"></path></svg>
+<span>Telegram</span></a><a href="https://max.ru/id7811623753_bot" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M12.3 1.5c6 0 10.2 4.2 10.2 10.1 0 6-4.3 10.5-10.2 10.5-1.8 0-3.2-.3-4.6-.9l-3.9 1.2c-.8.2-1.3-.3-1.3-1.1v-9.1C2.5 5.9 6.4 1.5 12.3 1.5Zm.1 5.2c-3 0-5 2.3-5 5.5v4.4l2.1-.7c.8.7 1.8 1 2.9 1 3 0 5.1-2.2 5.1-5.2s-2.1-5-5.1-5Z" fill-rule="evenodd"></path></svg>
+<span>MAX</span></a></div>
+</div>
+</div>
+<form aria-labelledby="project-form-heading" class="project-form" id="project-form">
+<h3 id="project-form-heading">Расскажите о проекте</h3>
+<label>
+  Ваше имя <span aria-hidden="true">*</span>
+  <input autocomplete="name" name="name" placeholder="Как к вам обращаться" required type="text">
+</label>
+
+<div class="project-form__row">
+  <label>
+    Телефон <span aria-hidden="true">*</span>
+    <input autocomplete="tel" name="phone" placeholder="+7 (___) ___-__-__" required type="tel">
+  </label>
+
+  <label>
+    Email <span aria-hidden="true">*</span>
+    <input autocomplete="email" name="email" placeholder="example@mail.ru" required type="email">
+  </label>
+</div>
+<label class="project-form__task">Ваша задача<textarea name="task" placeholder="Что нужно упаковать, какой тираж и когда нужна упаковка" rows="3"></textarea></label>
+<div class="project-form__attachment">
+<label class="project-form__file-label" for="project-files"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="m8 13 7-7a3 3 0 0 1 4.2 4.2l-8.5 8.5a5 5 0 0 1-7-7l9-9" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path><path d="m6.5 14.5 8-8" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></svg><span>Прикрепить ТЗ или макет</span></label>
+<input aria-label="Прикрепить ТЗ или макет" class="project-form__file-input" id="project-files" multiple="" name="files" type="file"/>
+</div>
+<ul aria-label="Выбранные файлы" class="project-form__files" hidden="" id="project-file-list"></ul>
+<label class="project-form__consent"><input name="consent" required="" type="checkbox"/><span>Согласен на обработку персональных данных в соответствии с <a href="https://petropakspb.ru/politika-konfidenczialnosti-i-obrabotki-dannyix" rel="noopener noreferrer" target="_blank">политикой конфиденциальности</a></span></label>
+<button class="project-form__submit" type="submit">Отправить запрос <span><svg aria-hidden="true" fill="none" viewbox="0 0 32 24"><path d="M4 12h23m-8-8 8 8-8 8" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></span></button>
+<p aria-live="polite" class="project-form__status" hidden="" id="project-form-status" role="status"></p>
+</form>
+</div>
+</div>
+<footer aria-label="Подвал сайта ПЕТРОПАК" class="site-footer-v319 site-footer-v319--compact">
+<div class="wrap">
+<div class="site-footer-v319__columns">
+<a aria-label="ПЕТРОПАК, в начало страницы" class="site-footer-v319__logo" href="#top"><img alt="ПЕТРОПАК" height="183" src="assets/images/b4a02f9a3f04.png" width="660"/></a>
+<nav aria-label="Полезное" class="site-footer-v319__group"><ul class="site-footer-v319__links"><li><a href="https://petropakspb.ru/otzyivyi-o-nas" rel="noopener noreferrer" target="_blank"><span>Отзывы</span><svg aria-hidden="true" fill="none" viewbox="0 0 12 12"><path d="m4 2 4 4-4 4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"></path></svg></a></li><li><a href="https://petropakspb.ru/documentaciya" rel="noopener noreferrer" target="_blank"><span>Документация</span><svg aria-hidden="true" fill="none" viewbox="0 0 12 12"><path d="m4 2 4 4-4 4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"></path></svg></a></li><li><a href="https://petropakspb.ru/vakansii" rel="noopener noreferrer" target="_blank"><span>Карьера</span><svg aria-hidden="true" fill="none" viewbox="0 0 12 12"><path d="m4 2 4 4-4 4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"></path></svg></a></li><li><a href="https://petropakspb.ru/politika-konfidenczialnosti-i-obrabotki-dannyix" rel="noopener noreferrer" target="_blank">Политика конфиденциальности</a></li></ul></nav>
+</div>
+<div class="site-footer-v319__bottom">
+<p>© 1997–2026 ООО «ПЕТРОПАК». Все права защищены. Материалы данного сайта носят информационный характер и не являются публичной офертой, определяемой положениями статьи 437(2) ГК РФ. Права на товарные знаки, используемые на сайте, принадлежат правообладателям и используются исключительно в информационных целях.</p>
+</div>
+</div>
+</footer>
+</div>
+
+<dialog aria-labelledby="action-title" id="action-dialog">
+<h2 id="action-title"></h2><p id="action-copy"></p>
+<form method="dialog"><button class="button button-secondary">Закрыть</button></form>
+</dialog>
+
+
+<script id="review-source-texts" type="application/json">["Компания «Аквафор» сотрудничает с типографией «ПЕТРОПАК» уже более 8 лет. За время сотрудничества много воды утекло, многое мы преодолели вместе. Наш менеджер всегда очень внимательна к любым нашим пожеланиям. Лично для меня ценно, что она всегда напомнит о необходимости делать заказ, когда упаковка подходит к концу.", "Группа компаний «Навигатор» сотрудничает с компанией «ПЕТРОПАК» уже более 5 лет. Оперативность выполнения заказов предоставляет нам большие возможности для маневров. Удобство работы во всех планах: разработки новых позиций, согласование, запуск заказа, отгрузка.", "ООО «ПЕТРОПАК» зарекомендовали себя как ответственный партнер, применяющий индивидуальный подход к клиенту и соблюдающий принятые на себя обязательства. Сотрудники ООО «ПЕТРОПАК» из года в год показывают себя высококвалифицированными, тактичными и крайне доброжелательными специалистами.", "Работаем с этой компанией не первый год. Все четко, слаженно и вовремя. Быстро реагируют на любой как стандартный, так и нестандартный запрос. При этом исполнение не подводит.", "Работаем с компанией уже несколько лет! Все запросы по изготовлению коробок — только к ним. Всё чётко и быстро: реализуют любую идею, сделают прототип и доставят в офис для согласования.", "Работаем с компанией «ПЕТРОПАК» много лет. Коробка всегда выполнена качественно и доставлена в срок. Расскажут и подскажут очень подробно о деталях, в которых можно не разбираться."]</script>
+
+
+
+<dialog aria-labelledby="city-title" class="location-dialog" id="city-dialog">
+<h2 id="city-title">Выберите город</h2>
+<label for="city-search">Поиск города</label>
+<input autocomplete="off" autofocus="" id="city-search" placeholder="Введите название" type="search"/>
+<ul class="location-dialog__list" id="city-list"></ul>
+<p hidden="" id="city-empty" role="status">Город не найден.</p>
+<form method="dialog"><button class="button button-secondary location-dialog__close" type="submit">Закрыть</button></form>
+</dialog>
+
+</section></main><script defer="True" src="js/main.js"></script></body>
+</html>
